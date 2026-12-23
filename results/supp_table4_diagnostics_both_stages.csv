@@ -1,0 +1,24 @@
+﻿row,cell_1,cell_2,cell_3,cell_4
+1,Probe,Pre-patch $\Delta$ Change [95\% CI],Redecoded $\Delta$ Change [95\% CI],Redecoded $\Delta$ Retain
+2,C4,"$-0.07\,[-0.43, 0.27]$","$-0.07\,[-0.45, 0.26]$",$-0.09$
+3,C5,"$-0.04\,[-0.39, 0.23]$","$-0.05\,[-0.41, 0.24]$",$+0.08$
+4,C6,"$-0.04\,[-0.42, 0.29]$","$-0.03\,[-0.42, 0.30]$",$-0.03$
+5,Oracle strength,"$+0.26\,[-0.06, 0.54]$","$+0.22\,[-0.12, 0.51]$",$+0.06$
+6,V1 ($s=0.60$),$-1.20^\dagger$,$-0.94^\dagger$,$-3.36$
+7,V2 ($s=0.60$),$-3.02^\dagger$,$-2.74^\dagger$,$-4.97$
+8,V3 ($s=0.60$),$+1.26^\dagger$,$+1.25^\dagger$,$-0.07$
+9,P1 ($s=0.60$),$+1.38^\dagger$,$+1.33^\dagger$,$-0.08$
+10,P2 ($s=0.60$),$+0.04^\dagger$,$+0.06^\dagger$,$-0.01$
+11,P3 ($s=0.60$),$-0.03^\dagger$,$-0.00^\dagger$,$+0.00$
+12,Ideal latent ($s=0.00$),$+26.14^\dagger$,$+25.21^\dagger$,$+7.01$
+13,Ideal latent ($s=0.30$),$+2.49^\dagger$,$+2.39^\dagger$,$+1.42$
+14,Ideal latent ($s=0.60$),$+0.21^\dagger$,$+0.30^\dagger$,$+0.20$
+15,Privileged reg. ($s=0.00$),$+7.85^\dagger$,$+7.69^\dagger$,$-1.02$
+16,Privileged reg. ($s=0.30$),$+0.55^\dagger$,$+0.55^\dagger$,$+0.51$
+17,Privileged reg. ($s=0.60$),$+0.05^\dagger$,$+0.12^\dagger$,$+0.09$
+18,P2plus-front0,$+7.35^\dagger$,$+6.42^\dagger$,$-2.17$
+19,P2plus-pinned,$+5.52^\dagger$,$+5.08^\dagger$,$-0.73$
+20,P2plus-post,$+8.35^\dagger$,$+8.02^\dagger$,$-2.48$
+21,P3plus-front0,$+1.16^\dagger$,$+0.28^\dagger$,$-0.88$
+22,P3plus-pinned,$-0.06^\dagger$,$-0.22^\dagger$,$+0.11$
+23,P3plus-post,$+0.63^\dagger$,$+0.47^\dagger$,$-1.50$

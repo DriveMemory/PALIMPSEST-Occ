@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the PALIMPSEST manuscript when using this software."
+title: "PALIMPSEST: Preserving Motion Corrections in Diffusion-Based Occupancy World Models for Autonomous Driving"
+type: software
+authors:
+  - name: "Author List Pending Final Camera-Ready"
+repository-code: "https://github.com/DriveMemory/PALIMPSEST-Occ"
+license-url: "https://github.com/DriveMemory/PALIMPSEST-Occ/blob/main/LICENSE"
+keywords:
+  - semantic occupancy
+  - diffusion
+  - autonomous driving

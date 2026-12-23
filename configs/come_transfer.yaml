@@ -1,0 +1,5 @@
+backend: come
+policy: O
+observation: controlled
+split: development
+seeds: [0, 1, 2]

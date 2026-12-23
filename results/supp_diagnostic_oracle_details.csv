@@ -1,0 +1,4 @@
+﻿row,cell_1,cell_2,cell_3,cell_4,cell_5,cell_6
+1,Probe,Strength,Changed IoU,Retained IoU,$\Delta$ Changed,$\Delta$ Retained
+2,Oracle strength,---,$36.28$,$68.98$,$+0.26$,$+0.06$
+3,Oracle strength,---,$36.32$,$68.30$,$+0.22$,$+0.06$

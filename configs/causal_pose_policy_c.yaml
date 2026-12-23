@@ -1,0 +1,5 @@
+backend: dome
+policy: C
+observation: controlled
+split: development
+seeds: [0, 1, 2]

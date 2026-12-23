@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "palimpsest-occ"
+version = "0.1.1"
+description = "Post-sampling corrections for occupancy world models"
+readme = "README.md"
+license = "LicenseRef-MIT-NC"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10", "PyYAML>=6"]
+
+[project.optional-dependencies]
+verify = ["pandas>=2,<3", "matplotlib>=3.7", "pytest>=7"]
+online = ["pyquaternion==0.9.9", "mmengine==0.10.7", "einops>=0.7", "timm==1.0.27"]
+
+[tool.setuptools.packages.find]
+include = ["palimpsest*"]
+
+[tool.pytest.ini_options]
+addopts = "-p no:cacheprovider"
+pythonpath = ["."]
+testpaths = ["tests"]

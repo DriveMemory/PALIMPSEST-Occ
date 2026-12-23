@@ -1,0 +1,34 @@
+﻿filename,csv_line,policy,method,reference,rule,metric,n,point,low,high
+T67_causal_vs_oracle_paired.csv,2,C-O,PAL,O_PAL,,redecoded_retained_iou,49,0.0034231380623374573,-0.051530403805073725,0.06242293202226506
+T67_causal_vs_oracle_paired.csv,3,C-O,ReD,O_ReD,,redecoded_retained_iou,49,-1.8138938344053137,-3.0294727459267676,-0.6233110791801082
+T67_causal_vs_oracle_paired.csv,4,C-O,Anchor,O_Anchor,,redecoded_retained_iou,49,-0.08209416042485565,-0.164893833757239,0.0009459097400618867
+T67_causal_vs_oracle_paired.csv,5,C-O,PAL,O_PAL,,redecoded_changed_iou,49,-0.8064115827727026,-1.3406206072600273,-0.25578747615937303
+T67_causal_vs_oracle_paired.csv,6,C-O,ReD,O_ReD,,redecoded_changed_iou,49,-1.1726133700698809,-1.7377144982358936,-0.6119642576730103
+T67_causal_vs_oracle_paired.csv,7,C-O,Anchor,O_Anchor,,redecoded_changed_iou,49,-1.1121903427417013,-1.9026876396806385,-0.3199195051275938
+T67_causal_vs_oracle_paired.csv,8,C-O,PAL,O_PAL,,redecoded_stale_false_free,49,1.0144244910242604,0.324520642451511,1.6666003088440648
+T67_causal_vs_oracle_paired.csv,11,C-O,PAL,O_PAL,,redecoded_stale_false_occupied,48,0.13998498257721795,-0.432563090395144,0.6917164735129921
+T67_causal_paired_comparisons.csv,2,C,PAL,ReD,,redecoded_retained_iou,49,17.203707683530954,14.505157549570868,20.229763310965403
+T67_causal_paired_comparisons.csv,3,C,PAL,Hold,,redecoded_retained_iou,49,-0.04075300201063593,-0.3441192302241601,0.26326114967732184
+T67_causal_paired_comparisons.csv,4,C,PAL,Anchor,,redecoded_retained_iou,49,0.48499302093894636,0.3643022767368622,0.6155896281053672
+T67_causal_paired_comparisons.csv,5,C,PAL,ReD,,redecoded_changed_iou,49,-0.4436873957033616,-0.9587565516038734,0.08920119385913566
+T67_causal_paired_comparisons.csv,6,C,PAL,Hold,,redecoded_changed_iou,49,10.024511706683434,6.666084579023499,12.809893324901546
+T67_causal_paired_comparisons.csv,7,C,PAL,Anchor,,redecoded_changed_iou,49,0.9507307475781395,0.23785056863947476,1.674831408530713
+T67_causal_paired_comparisons.csv,12,C,PAL,Hold,,redecoded_stale_false_occupied,48,-54.590225440390036,-61.146443798598135,-48.370023428097625
+T67_causal_paired_comparisons.csv,17,C,PAL,ReD,,redecoded_changed_miou,49,-1.111715217523724,-2.1883486108428345,-0.10187759141909292
+T67_causal_paired_comparisons.csv,19,C,PAL,Anchor,,redecoded_changed_miou,49,1.2935646288423586,0.27666979894265925,2.328081990718987
+T67_causal_interaction_effects.csv,2,C-O gap,PAL,ReD,,retained_iou,49,1.8173169724676512,0.6390896612323343,2.9982137715790564
+T67_causal_interaction_effects.csv,6,C-O gap,PAL,Anchor,,changed_iou,49,0.3057787599689985,-0.3595183182558506,1.0360960365343044
+T67_causal_regional_future_paired.csv,72,unaligned,PAL,ReD,complete3,global_iou_3,50,-0.9620391445777449,-1.5652887455550912,-0.4995086257647433
+T67_causal_regional_future_paired.csv,82,unaligned,PAL,ReD,complete3,global_17class_3,50,-0.10377738049955143,-0.29950349295586204,0.12019735779014422
+T67_causal_regional_future_paired.csv,84,unaligned,PAL,O_PAL,complete3,global_17class_3,50,-5.485231940584597,-6.5692847523565945,-4.437200999931028
+T67_causal_regional_future_paired.csv,85,unaligned,ReD,O_ReD,complete3,global_17class_3,50,-5.456890767716406,-6.519337138379882,-4.463077934350278
+T67_causal_regional_future_paired.csv,86,unaligned,Anchor,O_Anchor,complete3,global_17class_3,50,-5.517038258172992,-6.623351297079968,-4.4462381357347125
+T67_causal_regional_future_paired.csv,142,unaligned,PAL,ReD,complete3,current_hidden_iou_3,50,-2.5333476349292856,-4.026535189484202,-1.353638427506006
+T67_causal_regional_future_paired.csv,202,unaligned,PAL,ReD,complete3,current_changed50_iou_3,49,-0.9175585455296242,-1.6596946673809894,-0.24325037294227003
+T67_causal_regional_future_paired.csv,294,compensated,PAL,O_PAL,complete3,global_17class_3,50,-5.196291585605472,-5.928265554364773,-4.472301990142051
+T67_causal_regional_future_paired.csv,295,compensated,ReD,O_ReD,complete3,global_17class_3,50,-5.246855489248671,-5.960400708222075,-4.484250953215189
+T67_causal_regional_future_paired.csv,296,compensated,Anchor,O_Anchor,complete3,global_17class_3,50,-5.219488389633468,-5.977498801474031,-4.46781727255879
+T67_causal_washout_summary.csv,2,Causal,hidden,pooled,,loss_percent,49,71.57160060192744,68.39541394812453,74.71488037672655
+T67_causal_washout_summary.csv,5,Causal,full,pooled,,loss_percent,49,70.60290536637488,67.45253917577209,73.71508019523539
+T67_causal_washout_summary.csv,14,Causal,hidden,partial,,loss_percent,47,73.49503539877641,69.44435357131526,77.40632784299956
+T67_causal_washout_summary.csv,17,Causal,full,partial,,loss_percent,47,71.4338960017048,67.52412332402423,75.34030982628359

@@ -1,0 +1,13 @@
+# Core (CPU)
+numpy>=1.24,<3
+scipy>=1.10
+PyYAML>=6
+
+# Numerical verification and unit tests (CPU)
+pandas>=2,<3
+matplotlib>=3.7
+pytest>=7
+
+# Full GPU evaluation needs separate environments. See docs/SETUP.md.
+# Install the matching torch and torchvision builds before the online extra.
+# COME needs xformers. The camera adapter needs MMCV and a CUDA compiler.
